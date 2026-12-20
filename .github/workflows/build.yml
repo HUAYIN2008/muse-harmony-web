@@ -17,7 +17,7 @@ jobs:
       - name: Download source
         shell: bash
         run: |
-          curl -L "https://muse.ai/files/1573856739136021/1789874518742004/cvvh8m02z6u00kld1115w4tw/muse-harmony-web.zip" -o source.zip
+          curl -L "https://muse.ai/files/1573856739136021/2955960384786309/o42ud88zeent9o06pulsenm0/muse-harmony-web.zip" -o source.zip
           unzip -q source.zip
           cp -a muse-harmony-web/. .
 
